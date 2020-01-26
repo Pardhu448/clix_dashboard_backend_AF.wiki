@@ -1,8 +1,8 @@
 Following are the steps involved in setting up airflow from UI:
 1. Open <Host IP:Port> on which airflow is hosted, in a browser
 2. In the source code, open ['clix_variables.json'](https://github.com/Pardhu448/clix_dashboard_backend_AF/blob/master/dags/config/clix_variables.json) with the following details:
- - current_update_date_* : date on which this setup is done
- - prev_update_date_* : date since when syncthing data is available.
+    - current_update_date_* : date on which this setup is done
+    - prev_update_date_* : date since when syncthing data is available.
 
 With these variables set, all data uploaded till today since the start of syncthing is processed as soon as we switch on the dag 
 3. Open 'Variables' in 'Admin' dropdown menu. Upload 'clix_variables.json' file which was created while setting up airflow docker and then click import
