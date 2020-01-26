@@ -6,7 +6,7 @@ Following are the steps involved in setting up clix_dashboard_backend_AF:
 3. Create all the required directories in clix_dashboard_backend_AF directory, which are mounted on airflow container:
    - run 'mkdir school_syncthing_data_live syncthing_data_static_vis state_level_data_logs'
 4. Update following host specifc variables in [clix_config.py](https://github.com/Pardhu448/clix_dashboard_backend_AF/blob/master/dags/config/clix_config.py) file: 
-1.  <Host Username> - username of the current user on the host
+   - <Host Username> - username of the current user on the host
 2.  <Host Server IP> - IP address of the host machine. To be able to do ssh from airflow dockerfile
 3.  <Host server password> - to be able to ssh into host machine
 4.  <backend db admin username> - admin of postgres DB used in [CLIxDashboard backend](https://github.com/Pardhu448/clix_dashboard_backend)
