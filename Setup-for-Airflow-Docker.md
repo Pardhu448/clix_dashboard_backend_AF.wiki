@@ -1,4 +1,3 @@
-#### Backend Data Pipeline for CLIxDashboard:
 Following are the steps involved in setting up clix_dashboard_backend_AF:
 
 1. Clone github repository of [clix_dashboard_backend_AF](https://github.com/Pardhu448/clix_dashboard_backend_AF) in the same folder as clix_dashbaord_backend, clix_dashboard_ui and CLIxDashboard. Move into clix_dashboard_backend_AF directory
