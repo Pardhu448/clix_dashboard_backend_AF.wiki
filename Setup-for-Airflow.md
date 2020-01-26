@@ -15,4 +15,8 @@ Following are the steps involved in setting up clix_dashboard_backend_AF:
    - backend db port - port on which postgres DB is available
    - backend db name - name of the db used inside postgres DB 
 6. Then run 'docker-compose up -d'
-7.    
+7. Finally update ['clix_variables.json'](https://github.com/Pardhu448/clix_dashboard_backend_AF/blob/master/dags/config/clix_variables.json) with the following:
+    - current_update_date_* : date on which this setup is done
+    - prev_update_date_* : date since when syncthing data is available. With
+  With these set all the data uploaded till today since the start of syncthing data is processed as soon as we start the scheduler in the airflow interface(explained in next section)
+      
