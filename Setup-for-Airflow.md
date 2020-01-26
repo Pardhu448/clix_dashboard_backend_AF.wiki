@@ -1,3 +1,17 @@
 #### Backend Data Pipeline for CLIxDashboard:
 Following are the steps involved in setting up clix_dashboard_backend_AF:
-1.  
+
+1. Clone github page of clix_dashboard_backend_AF from [here]() in the same folder as clix_dashbaord_backend, clix_dashboard_ui and CLIxDashboard. Move into clix_dashboard_backend_AF directory
+2. Set 'DOCKER_UID' argument in 'docker-compose.yml' file to user-id of current user of the host machine
+3. Create all the required directories in clix_dashboard_backend_AF directory, which are mounted on airflow container:
+   - run 'mkdir school_syncthing_data_live syncthing_data_static_vis state_level_data_logs'
+4. Update following host specifc variables in ['./dags/config/clix_config.py']():
+       * <Host Username> - username of the current user on the host
+       * <Host Server IP> - IP address of the host machine. To be able to do ssh from airflow dockerfile
+       * <Host server password> - to be able to ssh into host machine 
+       * <backend db admin username> - admin of postgres DB used in [CLIxDashboard backend]()
+       * <backend db admin password> - password of the same postgres DB
+       * <backend db port> - port on which postgres DB is available 
+       * <backend db name> - name of the db used inside postgres DB 
+5. Then run 'docker-compose up -d'
+   
