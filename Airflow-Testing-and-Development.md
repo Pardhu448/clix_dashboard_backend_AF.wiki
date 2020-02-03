@@ -1,2 +1,3 @@
 Following are some of the links to explore for tips on development and testing of Airflow:
 1. For development related tips and queries refer this [link](https://github.com/tuanavu/airflow-tutorial)
+2. For setting up test environment and writing tests - [link1](https://medium.com/wbaa/datas-inferno-7-circles-of-data-testing-hell-with-airflow-cef4adff58d8), [link2](https://github.com/danielvdende/data-testing-with-airflow)
