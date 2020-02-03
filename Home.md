@@ -4,7 +4,7 @@ We use Airflow to schedule and create data processing pipelines for CLIxDashboar
 
 Data is processed only for the new data that has been added since the last time processing was performed on a particular school. Final output for each school is loaded into postgres DB of CLIxDashboard backend(container: clix_dashboard_postgres).
 
-Following are some of the tips for designing and executing data pipelines:
+Following are some of tips for designing and executing data pipelines:
 * Make your dags comprising of as many tasks as possible each of which is a pure functions
 * Parallelise as much as possible   
 * Try to make every task idempotent, meaning, if you run the same function again result shouldnt change given the same input
