@@ -4,7 +4,7 @@ Following are the steps involved in setting up clix_dashboard_backend_AF:
 2. Set 'DOCKER_UID' argument in 'docker-compose.yml' file to user-id of current user of the host machine
 3. Set host port of 'webserver' service to the available port, default is '8080'
 4. Create all the required directories in clix_dashboard_backend_AF directory, which are mounted on airflow container:
-   - run 'mkdir school_syncthing_data_live syncthing_data_static_vis state_level_data_logs state_level_data_logs/tools_temp state_level_data_logs/modules_temp state_level_data_logs/serverlogs_temp'
+   - run 'mkdir school_syncthing_data_live syncthing_data_static_vis state_level_data_logs state_level_data_logs/tools_temp state_level_data_logs/modules_temp state_level_data_logs/serverlogs_temp state_level_data_logs/vis_data'
 5. Update following host specifc variables in [clix_config.py](https://github.com/Pardhu448/clix_dashboard_backend_AF/blob/master/dags/config/clix_config.py) file: 
    - Host Username - username of the current user on the host
    - Host Server IP - IP address of the host machine. To be able to do ssh from airflow dockerfile
